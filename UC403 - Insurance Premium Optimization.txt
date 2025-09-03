@@ -1,0 +1,91 @@
+Title: AI-Powered Insurance Premium Optimization
+
+Description:
+Build an application that dynamically adjusts insurance premiums based on customer behavior and risk analysis using AI Agents and ML models. The system ingests user behavior data (driving patterns, lifestyle, claims history), evaluates risks in real-time, and optimizes pricing strategies to prevent under/over-pricing.
+
+✅ Core Features
+1. Data Ingestion & Preprocessing
+
+Allow upload of CSV/Excel datasets with customer profiles:
+
+Age, income, location, driving history, health records, claims history, IoT/telematics data.
+
+Automated data cleaning, missing value handling, and normalization.
+
+2. ML Model for Premium Optimization
+
+Train ML models (Random Forest, Gradient Boosting, or XGBoost) to:
+
+Predict risk scores.
+
+Recommend dynamic premium pricing.
+
+Use regression models for premium prediction.
+
+AI Agent adjusts model continuously based on new behavioral data.
+
+3. AI Agent for Continuous Optimization
+
+Monitor customer behavior (e.g., safe driving, claim frequency).
+
+Recalculate premiums dynamically.
+
+Flag anomalies (e.g., fraudulent claims).
+
+4. Interactive Dashboard UI
+
+Built with React + TailwindCSS (or FastAPI + Jinja2 if simpler).
+
+Dashboard Sections:
+
+📊 Premium Trends (line/bar chart of dynamic pricing vs static pricing).
+
+🧑‍🤝‍🧑 Customer Segmentation (risk clusters visualized).
+
+📈 Model Accuracy & Predictions (confusion matrix, regression performance).
+
+📝 Customer Premium Report (per individual).
+
+5. Reports
+
+Generate PDF/Excel reports per customer.
+
+Report contains:
+
+Predicted premium.
+
+Key risk factors.
+
+Comparison with static model pricing.
+
+6. UI/UX Enhancements
+
+Clean card-based layout with customer insights.
+
+Search and filter customers.
+
+Dark/light mode toggle.
+
+Export/download reports button.
+
+7. Testing & Validation
+
+Test ML model on sample dataset.
+
+Validate real-time updates with simulated behavior data.
+
+Unit tests for data ingestion, model accuracy, and report generation.
+
+⚙️ Technical Approach
+
+Backend: FastAPI (Python)
+
+Frontend: React + TailwindCSS (or Replit HTML/CSS template if simpler)
+
+ML Libraries: scikit-learn, pandas, numpy, xgboost
+
+Visualization: matplotlib, seaborn, Plotly/Dash (optional)
+
+Database: SQLite (store users, risk scores, premiums)
+
+Reporting: ReportLab (PDF), openpyxl (Excel)
